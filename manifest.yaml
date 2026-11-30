@@ -1,0 +1,20 @@
+manifestVersion: 1
+app: com.example.page-assist
+name: Page Assist
+vendor: com.example
+description: Test-only Lani import preview for the Page Assist browser extension fork.
+version: 0.1.0
+channels:
+  - dev
+workload:
+  mode: graph-in-host
+topology:
+  ninjaRealm: none
+  database: none
+portal:
+  mode: none
+health:
+  smoke:
+    - kind: readyz
+resources:
+  profile: small
