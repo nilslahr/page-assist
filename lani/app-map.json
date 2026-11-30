@@ -1,0 +1,38 @@
+{
+  "schema": "lani.app-map.v1",
+  "app": {
+    "id": "page-assist",
+    "vendor": "com.example",
+    "version": "1",
+    "displayName": "Page Assist",
+    "root": ".",
+    "registryId": "com.example.page-assist"
+  },
+  "tools": [],
+  "machine": [],
+  "repos": [
+    {
+      "id": "page-assist",
+      "remote": "https://github.com/nilslahr/page-assist.git",
+      "line": "main",
+      "may": "change"
+    }
+  ],
+  "signIns": [],
+  "build": [
+    {
+      "id": "install-dependencies",
+      "phase": "install",
+      "in": "page-assist",
+      "run": "bun install",
+      "why": "Install the extension dependencies"
+    },
+    {
+      "id": "build-extension",
+      "phase": "build",
+      "in": "page-assist",
+      "run": "bun run build",
+      "why": "Build the browser extension"
+    }
+  ]
+}
